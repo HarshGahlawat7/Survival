@@ -32,7 +32,7 @@
 
 ## 🧠 Model Insights
 
-- **Algorithm:** Random Forest Classifier
+- **Algorithm:** Random Forest Classifier.
 - **Target Variable:** `Survived` (0 = No, 1 = Yes)
 - **Input Features:**
   - `Pclass` — Passenger Class (1st, 2nd, 3rd)
