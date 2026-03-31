@@ -22,8 +22,8 @@
 ## 🚀 Features
 
 ✅ Cleaned and preprocessed passenger data  
-✅ Encoded categorical variables for ML compatibility  
-✅ Trained and saved a robust Random Forest model  
+✅ Encoded categorical variables for ML compatibility.  
+✅ Trained and saved a robust Random Forest model.
 ✅ Gradio web interface for real-time prediction  
 ✅ Modular, maintainable code structure (training + UI)  
 ✅ Real-life applicability for marine rescue strategy planning  
